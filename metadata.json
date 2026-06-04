@@ -1,0 +1,6 @@
+{
+  "name": "Cass Global",
+  "description": "Premium construction, tiling, general maintenance, and professional removals in Cape Town, South Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
